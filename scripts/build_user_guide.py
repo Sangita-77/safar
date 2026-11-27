@@ -5,6 +5,8 @@ from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import mm
 from reportlab.platypus import (KeepTogether, PageBreak, Paragraph, SimpleDocTemplate, Spacer, Table, TableStyle)
 
+import utils.transport
+import utils.session
 OUT = "/app/frontend/public/docs/Safar_User_Guide.pdf"
 INK = colors.HexColor("#0E1A1F")
 BRAND = colors.HexColor("#FFB800")
